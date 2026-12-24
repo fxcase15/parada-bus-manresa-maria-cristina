@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fxcase15.github.io/parada-bus-manresa-maria-cristina/sitemap.xml
